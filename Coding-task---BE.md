@@ -64,4 +64,4 @@ explaining how to run and test your solution.
 
 ## Thanks
 
-Thanks for your time completing this task.
+Thanks for your time completing this task. If you have any questions you can email support@strategicdata.com.au.
