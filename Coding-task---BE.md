@@ -12,7 +12,7 @@ code yourself.
 We don't expect you to spend hours on this. Feel free to look at documentation
 for Docker and any middleware libraries you decide to use.
 
-Deliverables:
+## Deliverables
 
 A public github repository containing all source code required to run the
 solution. 
@@ -61,5 +61,7 @@ $ curl http://localhost:8080/wordfinder/dgo
 
 If you have chosen not to use docker them please ensure you include a readme
 explaining how to run and test your solution.
+
+## Thanks
 
 Thanks for your time completing this task.
