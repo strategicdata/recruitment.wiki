@@ -36,4 +36,4 @@ If you have chosen not to use docker them please ensure you include a readme exp
 
 ## Thanks
 
-Thanks for your time completing this task.
+Thanks for your time completing this task. If you have any questions you can email support@strategicdata.com.au.
