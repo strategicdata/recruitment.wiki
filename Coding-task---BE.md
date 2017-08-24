@@ -1,4 +1,4 @@
-Overview:
+## Overview
 
 Create a small web service that performs the word finding task as described
 below.
@@ -31,9 +31,9 @@ OR
 
 The API has two endpoints:
 
-* /ping -- returns 200 OK
+* `/ping` -- returns 200 OK
 
-* /wordfinder/:input
+* `/wordfinder/:input`
 
   where :input is a collection of letters from a-z (letters
   may repeat) This endpoint shall returns a JSON array of all words that can be
@@ -45,15 +45,19 @@ Linux systems, if the appropriate package is installed.
 
 If you have used docker we should be able to do this to test your solution:
 
+```
 $ docker build -t submission .
 ...
 $ docker run -d -p 8080:80 submission
 ...
 $ curl http://localhost:8080/ping
 OK
+```
 
+```
 $ curl http://localhost:8080/wordfinder/dgo
 [ "do", "dog", "go", "god" ]
+```
 
 If you have chosen not to use docker them please ensure you include a readme
 explaining how to run and test your solution.
