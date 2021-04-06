@@ -14,17 +14,11 @@ We don't expect you to spend hours on this. Feel free to look at documentation o
 
 ## Deliverables
 
-A public github repository containing all source code required to run the solution. 
+### 1. A public github repository containing all source code required to run the solution. 
 
-AND
+If you are familiar with Docker (or would like the extra challenge) then supply a Docker Compose file which will build and run your solution. The service, when run, will have a server listening on port 8080 (e.g. nginx).
 
-* If you are familiar with Docker (or would like the extra challenge) then supply a Docker Compose file which will build and run your solution. The service, when run, will have a server listening on port 8080 (e.g. nginx).
-
-OR
-
-* If not familiar with Docker then add instructions in the readme for running it and any prerequisites required.
-
-If you have used docker we should be able to do this to test your solution:
+We should be able to do this to test your solution:
 
 ```
 docker-compose run
@@ -32,7 +26,13 @@ docker-compose run
 
 We would then expect the application to be accessible via http://localhost:8080/
 
-If you have chosen not to use docker them please ensure you include a readme explaining how to run and test your solution.
+*OR*
+
+If you have chosen not to use Docker them please ensure you include in your readme an explanation of how to run and test your solution including any prerequisites required.
+
+### 2. A "Features / Limitations" section in your readme file
+
+This section should document any particular features or limitations of your solution that may impact a user. If you have implemented any specific UI/UX features to ensure a good user experience then document those. If not, but you are aware of limitations of your solution from a UI/UX perspective, then document those. It's fine to do either of these things, or a combination. We aren't expecting a polished solution. We want to gain an understanding of your approach to the UI/UX aspects of front end development.
 
 ## Thanks
 
