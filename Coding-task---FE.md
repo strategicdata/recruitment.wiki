@@ -28,7 +28,7 @@ docker-compose run
 
 We would then expect the application to be accessible via http://localhost:8080/
 
-**OR**
+**or**
 
 If you have chosen not to use Docker them please ensure you include in your readme an explanation of how to run and test your solution including any prerequisites required.
 
