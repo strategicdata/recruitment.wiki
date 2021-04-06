@@ -34,7 +34,9 @@ If you have chosen not to use Docker them please ensure you include in your read
 
 ### 2. A "Features / Limitations" section in your readme file
 
-This section should document any particular features or limitations of your solution that may impact a user. If you have implemented any specific UI/UX features to ensure a good user experience then document those. If not, but you are aware of limitations of your solution from a UI/UX perspective, then document those. It's fine to do either of these things, or a combination. We aren't expecting a polished solution. We want to gain an understanding of your approach to the UI/UX aspects of front end development.
+Short dot point responses are fine. We're not after an essay, we want to gain an understanding of anything you considered when implementing your solution.
+
+Note any features or limitations of your solution that may impact a user. If you have implemented any specific UI/UX features to ensure a good user experience then document those. If not, but you are aware of limitations of your solution from a UI/UX perspective, then document those. It's fine to do either of these things, or a combination. We aren't expecting a polished solution.
 
 ## Thanks
 
