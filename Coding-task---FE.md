@@ -14,6 +14,8 @@ We don't expect you to spend hours on this. Feel free to look at documentation o
 
 ## Deliverables
 
+Ensure your submission addresses _both_ of the following requirements.
+
 ### 1. A public github repository containing all source code required to run the solution. 
 
 If you are familiar with Docker (or would like the extra challenge) then supply a Docker Compose file which will build and run your solution. The service, when run, will have a server listening on port 8080 (e.g. nginx).
